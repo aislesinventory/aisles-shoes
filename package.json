@@ -1,0 +1,40 @@
+{
+  "name": "aisles-shoes",
+  "version": "1.0.5",
+  "description": "Aisles Shoes CLI and JavaScript client: which stores have a shoe in stock, by size, brand and color, from aislesinventory-shoes.com. Read-only, no key.",
+  "homepage": "https://aislesinventory-shoes.com/developers",
+  "license": "MIT",
+  "author": "Aisles Shoes (https://aislesinventory-shoes.com)",
+  "keywords": [
+    "aisles-shoes",
+    "aisles",
+    "aisles-inventory",
+    "cli",
+    "sdk",
+    "in-stock",
+    "shopping"
+  ],
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "aisles-shoes": "bin/aisles.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/aislesinventory/aislesinventory-shoes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aislesinventory/aislesinventory-shoes.git"
+  }
+}

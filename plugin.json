@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aisles-shoes",
+  "version": "1.0.5",
+  "description": "Aisles Shoes: which stores have a shoe in stock, by size, brand and color, through the site's MCP server (https://aislesinventory-shoes.com/mcp) and the aisles-shoes CLI. Read-only, no key.",
+  "author": {
+    "name": "Aisles Inc.",
+    "url": "https://aislesinventory-shoes.com"
+  },
+  "homepage": "https://aislesinventory-shoes.com/developers",
+  "repository": "https://github.com/aislesinventory/aislesinventory-shoes",
+  "license": "MIT",
+  "keywords": [
+    "aisles-shoes",
+    "aisles",
+    "in-stock",
+    "shopping",
+    "mcp"
+  ]
+}
